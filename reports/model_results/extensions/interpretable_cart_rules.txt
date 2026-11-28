@@ -1,0 +1,94 @@
+|--- int_rate <= 13.115
+|   |--- int_rate <= 10.155
+|   |   |--- int_rate <= 7.890
+|   |   |   |--- annual_inc <= 66880.000
+|   |   |   |   |--- fico_range_low <= 757.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- fico_range_low >  757.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- annual_inc >  66880.000
+|   |   |   |   |--- fico_range_high <= 731.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- fico_range_high >  731.500
+|   |   |   |   |   |--- class: 0
+|   |   |--- int_rate >  7.890
+|   |   |   |--- annual_inc <= 45074.000
+|   |   |   |   |--- annual_inc <= 30532.000
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- annual_inc >  30532.000
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- annual_inc >  45074.000
+|   |   |   |   |--- dti <= 24.405
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- dti >  24.405
+|   |   |   |   |   |--- class: 0
+|   |--- int_rate >  10.155
+|   |   |--- term_months <= 48.000
+|   |   |   |--- annual_inc <= 61217.000
+|   |   |   |   |--- dti <= 18.455
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- dti >  18.455
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- annual_inc >  61217.000
+|   |   |   |   |--- grade_B <= 0.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- grade_B >  0.500
+|   |   |   |   |   |--- class: 0
+|   |   |--- term_months >  48.000
+|   |   |   |--- annual_inc <= 63676.000
+|   |   |   |   |--- annual_inc <= 42998.000
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- annual_inc >  42998.000
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- annual_inc >  63676.000
+|   |   |   |   |--- fico_range_low <= 757.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- fico_range_low >  757.500
+|   |   |   |   |   |--- class: 0
+|--- int_rate >  13.115
+|   |--- term_months <= 48.000
+|   |   |--- int_rate <= 16.265
+|   |   |   |--- annual_inc <= 66023.000
+|   |   |   |   |--- dti <= 20.575
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- dti >  20.575
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- annual_inc >  66023.000
+|   |   |   |   |--- annual_inc <= 101480.000
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- annual_inc >  101480.000
+|   |   |   |   |   |--- class: 0
+|   |   |--- int_rate >  16.265
+|   |   |   |--- annual_inc <= 60623.500
+|   |   |   |   |--- installment <= 223.700
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- installment >  223.700
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- annual_inc >  60623.500
+|   |   |   |   |--- int_rate <= 21.985
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- int_rate >  21.985
+|   |   |   |   |   |--- class: 1
+|   |--- term_months >  48.000
+|   |   |--- int_rate <= 17.830
+|   |   |   |--- annual_inc <= 60946.500
+|   |   |   |   |--- grade_D <= 0.500
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- grade_D >  0.500
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- annual_inc >  60946.500
+|   |   |   |   |--- dti <= 18.605
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- dti >  18.605
+|   |   |   |   |   |--- class: 1
+|   |   |--- int_rate >  17.830
+|   |   |   |--- annual_inc <= 74018.500
+|   |   |   |   |--- int_rate <= 21.985
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- int_rate >  21.985
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- annual_inc >  74018.500
+|   |   |   |   |--- annual_inc <= 120074.000
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- annual_inc >  120074.000
+|   |   |   |   |   |--- class: 1

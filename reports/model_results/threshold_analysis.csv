@@ -1,0 +1,7 @@
+Model,Default_Threshold,Val_F1_at_0.50,Val_Recall_at_0.50,Val_Precision_at_0.50,Locked_Optimal_Threshold,Val_F1_at_Locked,Val_Recall_at_Locked,Val_Precision_at_Locked
+LR_Borrower,0.5,0.4539,0.6552,0.3473,0.51,0.4542,0.6349,0.3536
+LR_Macro,0.5,0.4312,0.4768,0.3935,0.42,0.4468,0.6412,0.3429
+RF_Borrower,0.5,0.4532,0.605,0.3623,0.49,0.4535,0.6285,0.3547
+RF_Macro,0.5,0.4498,0.5691,0.3718,0.47,0.4525,0.6436,0.3489
+XGB_Borrower,0.5,0.455,0.6237,0.3582,0.48,0.4558,0.6625,0.3474
+XGB_Macro,0.5,0.4538,0.604,0.3634,0.49,0.4544,0.6256,0.3568

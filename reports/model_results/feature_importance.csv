@@ -1,0 +1,379 @@
+Model,Feature,Importance,Metric
+RF_Borrower,loan_amnt,0.035616894747395066,Gini_Importance
+RF_Borrower,term_months,0.10281257268935097,Gini_Importance
+RF_Borrower,int_rate,0.16317824212481408,Gini_Importance
+RF_Borrower,installment,0.03565096168874223,Gini_Importance
+RF_Borrower,annual_inc,0.054471382890572545,Gini_Importance
+RF_Borrower,dti,0.050401861617904324,Gini_Importance
+RF_Borrower,delinq_2yrs,0.0038162073743718684,Gini_Importance
+RF_Borrower,fico_range_low,0.03715154825113927,Gini_Importance
+RF_Borrower,fico_range_high,0.041427439357153276,Gini_Importance
+RF_Borrower,inq_last_6mths,0.010879727442522419,Gini_Importance
+RF_Borrower,open_acc,0.019773792375447838,Gini_Importance
+RF_Borrower,pub_rec,0.002356917209455981,Gini_Importance
+RF_Borrower,revol_bal,0.03373213270889602,Gini_Importance
+RF_Borrower,revol_util,0.030181358612883978,Gini_Importance
+RF_Borrower,total_acc,0.023466091434933358,Gini_Importance
+RF_Borrower,pub_rec_bankruptcies,0.0018127753796082114,Gini_Importance
+RF_Borrower,grade_A,0.08915800884380612,Gini_Importance
+RF_Borrower,grade_B,0.044559782056498964,Gini_Importance
+RF_Borrower,grade_C,0.015673552601776504,Gini_Importance
+RF_Borrower,grade_D,0.020987309225942774,Gini_Importance
+RF_Borrower,grade_E,0.02275754287388279,Gini_Importance
+RF_Borrower,grade_F,0.009611719965851988,Gini_Importance
+RF_Borrower,grade_G,0.0034634565980853475,Gini_Importance
+RF_Borrower,sub_grade_A1,0.00611357040890361,Gini_Importance
+RF_Borrower,sub_grade_A2,0.003459561852007739,Gini_Importance
+RF_Borrower,sub_grade_A3,0.00540265682844921,Gini_Importance
+RF_Borrower,sub_grade_A4,0.0067065074182125215,Gini_Importance
+RF_Borrower,sub_grade_A5,0.007408023065835667,Gini_Importance
+RF_Borrower,sub_grade_B1,0.007646026236556071,Gini_Importance
+RF_Borrower,sub_grade_B2,0.006034978757732191,Gini_Importance
+RF_Borrower,sub_grade_B3,0.004514691315521828,Gini_Importance
+RF_Borrower,sub_grade_B4,0.0034039106507488233,Gini_Importance
+RF_Borrower,sub_grade_B5,0.00248474976748095,Gini_Importance
+RF_Borrower,sub_grade_C1,0.0032857623839319633,Gini_Importance
+RF_Borrower,sub_grade_C2,0.002150135173542797,Gini_Importance
+RF_Borrower,sub_grade_C3,0.001642103653840472,Gini_Importance
+RF_Borrower,sub_grade_C4,0.0012091488216900517,Gini_Importance
+RF_Borrower,sub_grade_C5,0.0012404635540110892,Gini_Importance
+RF_Borrower,sub_grade_D1,0.0012384635755957852,Gini_Importance
+RF_Borrower,sub_grade_D2,0.0009940860365348972,Gini_Importance
+RF_Borrower,sub_grade_D3,0.0014002781095889087,Gini_Importance
+RF_Borrower,sub_grade_D4,0.0008417364195654758,Gini_Importance
+RF_Borrower,sub_grade_D5,0.0007431169465371153,Gini_Importance
+RF_Borrower,sub_grade_E1,0.0007410512611228927,Gini_Importance
+RF_Borrower,sub_grade_E2,0.0009133569555217961,Gini_Importance
+RF_Borrower,sub_grade_E3,0.00045036158846127817,Gini_Importance
+RF_Borrower,sub_grade_E4,0.0007135482238253926,Gini_Importance
+RF_Borrower,sub_grade_E5,0.0008244792991358596,Gini_Importance
+RF_Borrower,sub_grade_F1,0.00044976180009952284,Gini_Importance
+RF_Borrower,sub_grade_F2,0.0002755697254352926,Gini_Importance
+RF_Borrower,sub_grade_F3,0.00044477874345240717,Gini_Importance
+RF_Borrower,sub_grade_F4,0.00039415096609891155,Gini_Importance
+RF_Borrower,sub_grade_F5,0.0001487734450736848,Gini_Importance
+RF_Borrower,sub_grade_G1,0.00027193347405019247,Gini_Importance
+RF_Borrower,sub_grade_G2,4.7865247113184675e-05,Gini_Importance
+RF_Borrower,sub_grade_G3,2.412216690131746e-05,Gini_Importance
+RF_Borrower,sub_grade_G4,8.602634730890862e-06,Gini_Importance
+RF_Borrower,sub_grade_G5,3.796088294254987e-05,Gini_Importance
+RF_Borrower,emp_length_1 year,0.0014681075130395713,Gini_Importance
+RF_Borrower,emp_length_10+ years,0.003949254745147186,Gini_Importance
+RF_Borrower,emp_length_2 years,0.0017712086736824976,Gini_Importance
+RF_Borrower,emp_length_3 years,0.001421879889573865,Gini_Importance
+RF_Borrower,emp_length_4 years,0.0012017086767292925,Gini_Importance
+RF_Borrower,emp_length_5 years,0.0014066492668562667,Gini_Importance
+RF_Borrower,emp_length_6 years,0.0012222324805219408,Gini_Importance
+RF_Borrower,emp_length_7 years,0.0011110541865518402,Gini_Importance
+RF_Borrower,emp_length_8 years,0.0009632168923729764,Gini_Importance
+RF_Borrower,emp_length_9 years,0.0008063661034244918,Gini_Importance
+RF_Borrower,emp_length_< 1 year,0.0017603634125007,Gini_Importance
+RF_Borrower,emp_length_Missing,0.004501712974830008,Gini_Importance
+RF_Borrower,home_ownership_MORTGAGE,0.00794726893964602,Gini_Importance
+RF_Borrower,home_ownership_NONE,0.0,Gini_Importance
+RF_Borrower,home_ownership_OTHER,0.0,Gini_Importance
+RF_Borrower,home_ownership_OWN,0.0015460063943752485,Gini_Importance
+RF_Borrower,home_ownership_RENT,0.006981796526276786,Gini_Importance
+RF_Borrower,verification_status_Not Verified,0.013919453229948057,Gini_Importance
+RF_Borrower,verification_status_Source Verified,0.004265140134933718,Gini_Importance
+RF_Borrower,verification_status_Verified,0.003862344633532344,Gini_Importance
+RF_Borrower,purpose_car,0.00033253034653746137,Gini_Importance
+RF_Borrower,purpose_credit_card,0.0031369956916377645,Gini_Importance
+RF_Borrower,purpose_debt_consolidation,0.003846758286562438,Gini_Importance
+RF_Borrower,purpose_educational,0.0,Gini_Importance
+RF_Borrower,purpose_home_improvement,0.0012277582824460546,Gini_Importance
+RF_Borrower,purpose_house,8.180918255667039e-05,Gini_Importance
+RF_Borrower,purpose_major_purchase,0.0005098169282935584,Gini_Importance
+RF_Borrower,purpose_medical,0.0003146022535062519,Gini_Importance
+RF_Borrower,purpose_moving,0.00021042461859477042,Gini_Importance
+RF_Borrower,purpose_other,0.0014244575846103058,Gini_Importance
+RF_Borrower,purpose_renewable_energy,0.0,Gini_Importance
+RF_Borrower,purpose_small_business,0.0019097083871804394,Gini_Importance
+RF_Borrower,purpose_vacation,0.00019526425033091844,Gini_Importance
+RF_Borrower,purpose_wedding,9.654405251225074e-05,Gini_Importance
+RF_Macro,loan_amnt,0.034168287671292305,Gini_Importance
+RF_Macro,term_months,0.09748516704311408,Gini_Importance
+RF_Macro,int_rate,0.18377659397948648,Gini_Importance
+RF_Macro,installment,0.03483730922579525,Gini_Importance
+RF_Macro,annual_inc,0.054976556966982976,Gini_Importance
+RF_Macro,dti,0.04705449133096063,Gini_Importance
+RF_Macro,delinq_2yrs,0.0037328525519492624,Gini_Importance
+RF_Macro,fico_range_low,0.03782434993559591,Gini_Importance
+RF_Macro,fico_range_high,0.04055040777465605,Gini_Importance
+RF_Macro,inq_last_6mths,0.010167793855610447,Gini_Importance
+RF_Macro,open_acc,0.019161177760934435,Gini_Importance
+RF_Macro,pub_rec,0.0022502371552284195,Gini_Importance
+RF_Macro,revol_bal,0.03153141393702804,Gini_Importance
+RF_Macro,revol_util,0.030265917257897585,Gini_Importance
+RF_Macro,total_acc,0.022519545572392337,Gini_Importance
+RF_Macro,pub_rec_bankruptcies,0.0017345263861315596,Gini_Importance
+RF_Macro,unemployment,0.007945352054166034,Gini_Importance
+RF_Macro,inflation,0.0059796016095380895,Gini_Importance
+RF_Macro,GDP_growth,0.006253737660022381,Gini_Importance
+RF_Macro,real_interest_rate,0.006596221979889939,Gini_Importance
+RF_Macro,GDP_per_capita,0.006990139263660752,Gini_Importance
+RF_Macro,grade_A,0.06287627966780382,Gini_Importance
+RF_Macro,grade_B,0.04032136655799374,Gini_Importance
+RF_Macro,grade_C,0.014814189159057073,Gini_Importance
+RF_Macro,grade_D,0.018574699650112714,Gini_Importance
+RF_Macro,grade_E,0.02243379010933327,Gini_Importance
+RF_Macro,grade_F,0.011313261772854553,Gini_Importance
+RF_Macro,grade_G,0.002453822161690814,Gini_Importance
+RF_Macro,sub_grade_A1,0.007409489927115159,Gini_Importance
+RF_Macro,sub_grade_A2,0.004807192475790437,Gini_Importance
+RF_Macro,sub_grade_A3,0.004137912115428165,Gini_Importance
+RF_Macro,sub_grade_A4,0.008934203393896563,Gini_Importance
+RF_Macro,sub_grade_A5,0.007073324907161626,Gini_Importance
+RF_Macro,sub_grade_B1,0.0058283407114738395,Gini_Importance
+RF_Macro,sub_grade_B2,0.005341637550149442,Gini_Importance
+RF_Macro,sub_grade_B3,0.0034273686485219302,Gini_Importance
+RF_Macro,sub_grade_B4,0.0025550381266562206,Gini_Importance
+RF_Macro,sub_grade_B5,0.0021787703981777005,Gini_Importance
+RF_Macro,sub_grade_C1,0.0028503817925297848,Gini_Importance
+RF_Macro,sub_grade_C2,0.0024470836324528627,Gini_Importance
+RF_Macro,sub_grade_C3,0.0014164926627841456,Gini_Importance
+RF_Macro,sub_grade_C4,0.001136556822114097,Gini_Importance
+RF_Macro,sub_grade_C5,0.001349843623498573,Gini_Importance
+RF_Macro,sub_grade_D1,0.0014034370021988722,Gini_Importance
+RF_Macro,sub_grade_D2,0.001140897355665408,Gini_Importance
+RF_Macro,sub_grade_D3,0.0007490948515162727,Gini_Importance
+RF_Macro,sub_grade_D4,0.0007233795527394951,Gini_Importance
+RF_Macro,sub_grade_D5,0.0008211439973407036,Gini_Importance
+RF_Macro,sub_grade_E1,0.0012749812785147307,Gini_Importance
+RF_Macro,sub_grade_E2,0.0008102805455588965,Gini_Importance
+RF_Macro,sub_grade_E3,0.0009032888751802015,Gini_Importance
+RF_Macro,sub_grade_E4,0.0006037359248754639,Gini_Importance
+RF_Macro,sub_grade_E5,0.0007349362047581742,Gini_Importance
+RF_Macro,sub_grade_F1,0.0003495916562801716,Gini_Importance
+RF_Macro,sub_grade_F2,0.00030947385133319204,Gini_Importance
+RF_Macro,sub_grade_F3,0.0003303439681368583,Gini_Importance
+RF_Macro,sub_grade_F4,0.0003043578445659751,Gini_Importance
+RF_Macro,sub_grade_F5,8.716080470198093e-05,Gini_Importance
+RF_Macro,sub_grade_G1,0.00034073280197181985,Gini_Importance
+RF_Macro,sub_grade_G2,3.0275810172854515e-05,Gini_Importance
+RF_Macro,sub_grade_G3,1.0652467957308687e-05,Gini_Importance
+RF_Macro,sub_grade_G4,3.3973636031251844e-05,Gini_Importance
+RF_Macro,sub_grade_G5,1.983400857506206e-05,Gini_Importance
+RF_Macro,emp_length_1 year,0.0012012545986136314,Gini_Importance
+RF_Macro,emp_length_10+ years,0.003887048205253858,Gini_Importance
+RF_Macro,emp_length_2 years,0.0015965349578450313,Gini_Importance
+RF_Macro,emp_length_3 years,0.001362326397156825,Gini_Importance
+RF_Macro,emp_length_4 years,0.0010928594683539594,Gini_Importance
+RF_Macro,emp_length_5 years,0.0013817839857777577,Gini_Importance
+RF_Macro,emp_length_6 years,0.001193855301568894,Gini_Importance
+RF_Macro,emp_length_7 years,0.0011765534479155821,Gini_Importance
+RF_Macro,emp_length_8 years,0.0009487533463119456,Gini_Importance
+RF_Macro,emp_length_9 years,0.0007418501714135428,Gini_Importance
+RF_Macro,emp_length_< 1 year,0.0015446839115131454,Gini_Importance
+RF_Macro,emp_length_Missing,0.0038725021322679578,Gini_Importance
+RF_Macro,home_ownership_MORTGAGE,0.006871954692679423,Gini_Importance
+RF_Macro,home_ownership_NONE,0.0,Gini_Importance
+RF_Macro,home_ownership_OTHER,0.0,Gini_Importance
+RF_Macro,home_ownership_OWN,0.0015238880609599785,Gini_Importance
+RF_Macro,home_ownership_RENT,0.007193856866004393,Gini_Importance
+RF_Macro,verification_status_Not Verified,0.013554800655374418,Gini_Importance
+RF_Macro,verification_status_Source Verified,0.0038457595900380625,Gini_Importance
+RF_Macro,verification_status_Verified,0.003749834928760059,Gini_Importance
+RF_Macro,purpose_car,0.00024957589534524703,Gini_Importance
+RF_Macro,purpose_credit_card,0.003309611495824027,Gini_Importance
+RF_Macro,purpose_debt_consolidation,0.003972888452032744,Gini_Importance
+RF_Macro,purpose_educational,0.0,Gini_Importance
+RF_Macro,purpose_home_improvement,0.0012047214637574842,Gini_Importance
+RF_Macro,purpose_house,6.18796504338367e-05,Gini_Importance
+RF_Macro,purpose_major_purchase,0.00046039819621500913,Gini_Importance
+RF_Macro,purpose_medical,0.00022557718789188326,Gini_Importance
+RF_Macro,purpose_moving,0.0001692518682431256,Gini_Importance
+RF_Macro,purpose_other,0.0013238255596564827,Gini_Importance
+RF_Macro,purpose_renewable_energy,0.0,Gini_Importance
+RF_Macro,purpose_small_business,0.0016010649302892067,Gini_Importance
+RF_Macro,purpose_vacation,0.00013401833969610769,Gini_Importance
+RF_Macro,purpose_wedding,8.27869658021102e-05,Gini_Importance
+XGB_Borrower,loan_amnt,0.0068915607407689095,Gain_Weight
+XGB_Borrower,term_months,0.11790790408849716,Gain_Weight
+XGB_Borrower,int_rate,0.05890443176031113,Gain_Weight
+XGB_Borrower,installment,0.005437830928713083,Gain_Weight
+XGB_Borrower,annual_inc,0.009719068184494972,Gain_Weight
+XGB_Borrower,dti,0.0070641436614096165,Gain_Weight
+XGB_Borrower,delinq_2yrs,0.004830540157854557,Gain_Weight
+XGB_Borrower,fico_range_low,0.0069051203317940235,Gain_Weight
+XGB_Borrower,fico_range_high,0.007327078841626644,Gain_Weight
+XGB_Borrower,inq_last_6mths,0.00614549545571208,Gain_Weight
+XGB_Borrower,open_acc,0.005552148912101984,Gain_Weight
+XGB_Borrower,pub_rec,0.004597894381731749,Gain_Weight
+XGB_Borrower,revol_bal,0.005554377567023039,Gain_Weight
+XGB_Borrower,revol_util,0.004405687563121319,Gain_Weight
+XGB_Borrower,total_acc,0.0042290594428777695,Gain_Weight
+XGB_Borrower,pub_rec_bankruptcies,0.004484822042286396,Gain_Weight
+XGB_Borrower,grade_A,0.2646443545818329,Gain_Weight
+XGB_Borrower,grade_B,0.0984741598367691,Gain_Weight
+XGB_Borrower,grade_C,0.024983800947666168,Gain_Weight
+XGB_Borrower,grade_D,0.018183423206210136,Gain_Weight
+XGB_Borrower,grade_E,0.006067497190088034,Gain_Weight
+XGB_Borrower,grade_F,0.005750936456024647,Gain_Weight
+XGB_Borrower,grade_G,0.004528917837888002,Gain_Weight
+XGB_Borrower,sub_grade_A1,0.005157427862286568,Gain_Weight
+XGB_Borrower,sub_grade_A2,0.0059380196034908295,Gain_Weight
+XGB_Borrower,sub_grade_A3,0.004437750205397606,Gain_Weight
+XGB_Borrower,sub_grade_A4,0.005209630820900202,Gain_Weight
+XGB_Borrower,sub_grade_A5,0.009770829230546951,Gain_Weight
+XGB_Borrower,sub_grade_B1,0.007241631858050823,Gain_Weight
+XGB_Borrower,sub_grade_B2,0.0054292017593979836,Gain_Weight
+XGB_Borrower,sub_grade_B3,0.006107647903263569,Gain_Weight
+XGB_Borrower,sub_grade_B4,0.006754489149898291,Gain_Weight
+XGB_Borrower,sub_grade_B5,0.009373251348733902,Gain_Weight
+XGB_Borrower,sub_grade_C1,0.0050370953977108,Gain_Weight
+XGB_Borrower,sub_grade_C2,0.008492879569530487,Gain_Weight
+XGB_Borrower,sub_grade_C3,0.0070844609290361404,Gain_Weight
+XGB_Borrower,sub_grade_C4,0.004752183798700571,Gain_Weight
+XGB_Borrower,sub_grade_C5,0.006010731682181358,Gain_Weight
+XGB_Borrower,sub_grade_D1,0.005208992399275303,Gain_Weight
+XGB_Borrower,sub_grade_D2,0.004016407765448093,Gain_Weight
+XGB_Borrower,sub_grade_D3,0.005096770357340574,Gain_Weight
+XGB_Borrower,sub_grade_D4,0.004537477623671293,Gain_Weight
+XGB_Borrower,sub_grade_D5,0.004063527565449476,Gain_Weight
+XGB_Borrower,sub_grade_E1,0.004140382632613182,Gain_Weight
+XGB_Borrower,sub_grade_E2,0.0032259167637676,Gain_Weight
+XGB_Borrower,sub_grade_E3,0.0033607559744268656,Gain_Weight
+XGB_Borrower,sub_grade_E4,0.004110295325517654,Gain_Weight
+XGB_Borrower,sub_grade_E5,0.00384481530636549,Gain_Weight
+XGB_Borrower,sub_grade_F1,0.003909078426659107,Gain_Weight
+XGB_Borrower,sub_grade_F2,0.0,Gain_Weight
+XGB_Borrower,sub_grade_F3,0.0,Gain_Weight
+XGB_Borrower,sub_grade_F4,0.0019267346942797303,Gain_Weight
+XGB_Borrower,sub_grade_F5,0.0,Gain_Weight
+XGB_Borrower,sub_grade_G1,0.002919187769293785,Gain_Weight
+XGB_Borrower,sub_grade_G2,0.0,Gain_Weight
+XGB_Borrower,sub_grade_G3,0.002481670118868351,Gain_Weight
+XGB_Borrower,sub_grade_G4,0.0,Gain_Weight
+XGB_Borrower,sub_grade_G5,0.0,Gain_Weight
+XGB_Borrower,emp_length_1 year,0.004037135746330023,Gain_Weight
+XGB_Borrower,emp_length_10+ years,0.004748462699353695,Gain_Weight
+XGB_Borrower,emp_length_2 years,0.0046183462254703045,Gain_Weight
+XGB_Borrower,emp_length_3 years,0.0048950109630823135,Gain_Weight
+XGB_Borrower,emp_length_4 years,0.00367697118781507,Gain_Weight
+XGB_Borrower,emp_length_5 years,0.00528580229729414,Gain_Weight
+XGB_Borrower,emp_length_6 years,0.004382413811981678,Gain_Weight
+XGB_Borrower,emp_length_7 years,0.004587058909237385,Gain_Weight
+XGB_Borrower,emp_length_8 years,0.0040457663126289845,Gain_Weight
+XGB_Borrower,emp_length_9 years,0.004062075167894363,Gain_Weight
+XGB_Borrower,emp_length_< 1 year,0.006254628766328096,Gain_Weight
+XGB_Borrower,emp_length_Missing,0.009476982057094574,Gain_Weight
+XGB_Borrower,home_ownership_MORTGAGE,0.007470389362424612,Gain_Weight
+XGB_Borrower,home_ownership_NONE,0.0,Gain_Weight
+XGB_Borrower,home_ownership_OTHER,0.003483144799247384,Gain_Weight
+XGB_Borrower,home_ownership_OWN,0.004492482636123896,Gain_Weight
+XGB_Borrower,home_ownership_RENT,0.008854743093252182,Gain_Weight
+XGB_Borrower,verification_status_Not Verified,0.006056918762624264,Gain_Weight
+XGB_Borrower,verification_status_Source Verified,0.006863395683467388,Gain_Weight
+XGB_Borrower,verification_status_Verified,0.0037167766131460667,Gain_Weight
+XGB_Borrower,purpose_car,0.00477341003715992,Gain_Weight
+XGB_Borrower,purpose_credit_card,0.005049173720180988,Gain_Weight
+XGB_Borrower,purpose_debt_consolidation,0.0032180738635361195,Gain_Weight
+XGB_Borrower,purpose_educational,0.0,Gain_Weight
+XGB_Borrower,purpose_home_improvement,0.00463248323649168,Gain_Weight
+XGB_Borrower,purpose_house,0.004541747272014618,Gain_Weight
+XGB_Borrower,purpose_major_purchase,0.004934199620038271,Gain_Weight
+XGB_Borrower,purpose_medical,0.004430940840393305,Gain_Weight
+XGB_Borrower,purpose_moving,0.005772484000772238,Gain_Weight
+XGB_Borrower,purpose_other,0.004603767767548561,Gain_Weight
+XGB_Borrower,purpose_renewable_energy,0.004744428675621748,Gain_Weight
+XGB_Borrower,purpose_small_business,0.00850006751716137,Gain_Weight
+XGB_Borrower,purpose_vacation,0.006267796736210585,Gain_Weight
+XGB_Borrower,purpose_wedding,0.005293403286486864,Gain_Weight
+XGB_Macro,loan_amnt,0.006644295994192362,Gain_Weight
+XGB_Macro,term_months,0.1174224317073822,Gain_Weight
+XGB_Macro,int_rate,0.07423091679811478,Gain_Weight
+XGB_Macro,installment,0.004793938715010881,Gain_Weight
+XGB_Macro,annual_inc,0.009814273566007614,Gain_Weight
+XGB_Macro,dti,0.00690182251855731,Gain_Weight
+XGB_Macro,delinq_2yrs,0.004039122257381678,Gain_Weight
+XGB_Macro,fico_range_low,0.007988454774022102,Gain_Weight
+XGB_Macro,fico_range_high,0.01226118579506874,Gain_Weight
+XGB_Macro,inq_last_6mths,0.005765770096331835,Gain_Weight
+XGB_Macro,open_acc,0.005225301720201969,Gain_Weight
+XGB_Macro,pub_rec,0.0035844796802848577,Gain_Weight
+XGB_Macro,revol_bal,0.004977878648787737,Gain_Weight
+XGB_Macro,revol_util,0.003946161828935146,Gain_Weight
+XGB_Macro,total_acc,0.004091925453394651,Gain_Weight
+XGB_Macro,pub_rec_bankruptcies,0.004275938495993614,Gain_Weight
+XGB_Macro,unemployment,0.008414567448198795,Gain_Weight
+XGB_Macro,inflation,0.006063430570065975,Gain_Weight
+XGB_Macro,GDP_growth,0.005281406454741955,Gain_Weight
+XGB_Macro,real_interest_rate,0.006663633044809103,Gain_Weight
+XGB_Macro,GDP_per_capita,0.006709098815917969,Gain_Weight
+XGB_Macro,grade_A,0.23511531949043274,Gain_Weight
+XGB_Macro,grade_B,0.09769804030656815,Gain_Weight
+XGB_Macro,grade_C,0.027920478954911232,Gain_Weight
+XGB_Macro,grade_D,0.012207213789224625,Gain_Weight
+XGB_Macro,grade_E,0.007664672564715147,Gain_Weight
+XGB_Macro,grade_F,0.004722164943814278,Gain_Weight
+XGB_Macro,grade_G,0.00757666165009141,Gain_Weight
+XGB_Macro,sub_grade_A1,0.005615167785435915,Gain_Weight
+XGB_Macro,sub_grade_A2,0.004381709266453981,Gain_Weight
+XGB_Macro,sub_grade_A3,0.0033401576802134514,Gain_Weight
+XGB_Macro,sub_grade_A4,0.008541282266378403,Gain_Weight
+XGB_Macro,sub_grade_A5,0.01464558020234108,Gain_Weight
+XGB_Macro,sub_grade_B1,0.00735916243866086,Gain_Weight
+XGB_Macro,sub_grade_B2,0.004119711462408304,Gain_Weight
+XGB_Macro,sub_grade_B3,0.006449331995099783,Gain_Weight
+XGB_Macro,sub_grade_B4,0.0052598752081394196,Gain_Weight
+XGB_Macro,sub_grade_B5,0.01091355923563242,Gain_Weight
+XGB_Macro,sub_grade_C1,0.005576378665864468,Gain_Weight
+XGB_Macro,sub_grade_C2,0.007183358538895845,Gain_Weight
+XGB_Macro,sub_grade_C3,0.006403723731637001,Gain_Weight
+XGB_Macro,sub_grade_C4,0.0037060196045786142,Gain_Weight
+XGB_Macro,sub_grade_C5,0.005083149299025536,Gain_Weight
+XGB_Macro,sub_grade_D1,0.004869935568422079,Gain_Weight
+XGB_Macro,sub_grade_D2,0.0042642271146178246,Gain_Weight
+XGB_Macro,sub_grade_D3,0.0044805011712014675,Gain_Weight
+XGB_Macro,sub_grade_D4,0.0034472947008907795,Gain_Weight
+XGB_Macro,sub_grade_D5,0.004586806986480951,Gain_Weight
+XGB_Macro,sub_grade_E1,0.003568807151168585,Gain_Weight
+XGB_Macro,sub_grade_E2,0.0030272318981587887,Gain_Weight
+XGB_Macro,sub_grade_E3,0.0033109516371041536,Gain_Weight
+XGB_Macro,sub_grade_E4,0.0032102472614496946,Gain_Weight
+XGB_Macro,sub_grade_E5,0.002195072127506137,Gain_Weight
+XGB_Macro,sub_grade_F1,0.004513354040682316,Gain_Weight
+XGB_Macro,sub_grade_F2,0.0,Gain_Weight
+XGB_Macro,sub_grade_F3,0.0019460329785943031,Gain_Weight
+XGB_Macro,sub_grade_F4,0.0024702646769583225,Gain_Weight
+XGB_Macro,sub_grade_F5,0.0,Gain_Weight
+XGB_Macro,sub_grade_G1,0.0026074331253767014,Gain_Weight
+XGB_Macro,sub_grade_G2,0.0,Gain_Weight
+XGB_Macro,sub_grade_G3,0.0,Gain_Weight
+XGB_Macro,sub_grade_G4,0.0,Gain_Weight
+XGB_Macro,sub_grade_G5,0.0,Gain_Weight
+XGB_Macro,emp_length_1 year,0.0041823540814220905,Gain_Weight
+XGB_Macro,emp_length_10+ years,0.0043958439491689205,Gain_Weight
+XGB_Macro,emp_length_2 years,0.00478712422773242,Gain_Weight
+XGB_Macro,emp_length_3 years,0.003462808206677437,Gain_Weight
+XGB_Macro,emp_length_4 years,0.003488576738163829,Gain_Weight
+XGB_Macro,emp_length_5 years,0.004546074196696281,Gain_Weight
+XGB_Macro,emp_length_6 years,0.004002417903393507,Gain_Weight
+XGB_Macro,emp_length_7 years,0.004378337413072586,Gain_Weight
+XGB_Macro,emp_length_8 years,0.00427013635635376,Gain_Weight
+XGB_Macro,emp_length_9 years,0.003762654960155487,Gain_Weight
+XGB_Macro,emp_length_< 1 year,0.0057779462076723576,Gain_Weight
+XGB_Macro,emp_length_Missing,0.008754227310419083,Gain_Weight
+XGB_Macro,home_ownership_MORTGAGE,0.007878896780312061,Gain_Weight
+XGB_Macro,home_ownership_NONE,0.0,Gain_Weight
+XGB_Macro,home_ownership_OTHER,0.0,Gain_Weight
+XGB_Macro,home_ownership_OWN,0.003939388319849968,Gain_Weight
+XGB_Macro,home_ownership_RENT,0.009110575541853905,Gain_Weight
+XGB_Macro,verification_status_Not Verified,0.006517371628433466,Gain_Weight
+XGB_Macro,verification_status_Source Verified,0.005384530872106552,Gain_Weight
+XGB_Macro,verification_status_Verified,0.0029016362968832254,Gain_Weight
+XGB_Macro,purpose_car,0.003786472138017416,Gain_Weight
+XGB_Macro,purpose_credit_card,0.004650908522307873,Gain_Weight
+XGB_Macro,purpose_debt_consolidation,0.003262459998950362,Gain_Weight
+XGB_Macro,purpose_educational,0.0,Gain_Weight
+XGB_Macro,purpose_home_improvement,0.004310645163059235,Gain_Weight
+XGB_Macro,purpose_house,0.00454345578327775,Gain_Weight
+XGB_Macro,purpose_major_purchase,0.0038646096363663673,Gain_Weight
+XGB_Macro,purpose_medical,0.0041457838378846645,Gain_Weight
+XGB_Macro,purpose_moving,0.004596645012497902,Gain_Weight
+XGB_Macro,purpose_other,0.004395246040076017,Gain_Weight
+XGB_Macro,purpose_renewable_energy,0.003697227919474244,Gain_Weight
+XGB_Macro,purpose_small_business,0.00764469662681222,Gain_Weight
+XGB_Macro,purpose_vacation,0.005693339742720127,Gain_Weight
+XGB_Macro,purpose_wedding,0.0047907279804348946,Gain_Weight

@@ -1,0 +1,7 @@
+Algorithm,Metric,Macro_Minus_Borrower,Paired_Bootstrap_95CI_Lower,Paired_Bootstrap_95CI_Upper,Bootstrap_Replicates,Random_Seed,Interpretation
+Logistic Regression,ROC_AUC,0.0001380384993645567,2.47359721002538e-05,0.0002737122439293249,300,20261012,post-hoc uncertainty on already-inspected 2017 cohort
+Logistic Regression,PR_AUC,0.0001460415424724415,-0.00018443474845487444,0.00046400244077405,300,20261012,post-hoc uncertainty on already-inspected 2017 cohort
+Random Forest,ROC_AUC,-0.0005396625276028466,-0.0011482861239213772,-4.079424486308513e-05,300,20261012,post-hoc uncertainty on already-inspected 2017 cohort
+Random Forest,PR_AUC,0.0008154109787290587,-0.00037329884802766165,0.0020583259276925553,300,20261012,post-hoc uncertainty on already-inspected 2017 cohort
+XGBoost,ROC_AUC,-0.0016059420085082765,-0.002364370251328074,-0.0007200088407168573,300,20261012,post-hoc uncertainty on already-inspected 2017 cohort
+XGBoost,PR_AUC,-0.0014931447643184437,-0.003242319732199546,-0.0001443387007533203,300,20261012,post-hoc uncertainty on already-inspected 2017 cohort

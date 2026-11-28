@@ -1,0 +1,4 @@
+split,years,row_count,default_count,non_default_count,default_rate,non_default_rate
+TRAIN,2007–2014,174961,29673,145288,16.9598,83.0402
+VALIDATION,2015–2016,259361,55877,203484,21.5441,78.4559
+TEST,2017,65677,15193,50484,23.1329,76.8671

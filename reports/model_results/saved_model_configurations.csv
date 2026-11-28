@@ -1,0 +1,7 @@
+Model,Best_Iteration,Configuration_JSON
+LR_Borrower,,"{""C"": 0.01, ""class_weight"": ""balanced"", ""l1_ratio"": 0, ""max_iter"": 1000, ""penalty"": ""deprecated"", ""random_state"": 42, ""solver"": ""lbfgs""}"
+LR_Macro,,"{""C"": 0.01, ""class_weight"": ""balanced"", ""l1_ratio"": 0, ""max_iter"": 1000, ""penalty"": ""deprecated"", ""random_state"": 42, ""solver"": ""lbfgs""}"
+RF_Borrower,,"{""class_weight"": ""balanced_subsample"", ""max_depth"": 14, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 150, ""random_state"": 42}"
+RF_Macro,,"{""class_weight"": ""balanced_subsample"", ""max_depth"": 14, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 150, ""random_state"": 42}"
+XGB_Borrower,125.0,"{""colsample_bytree"": 0.8, ""early_stopping_rounds"": 35, ""eval_metric"": ""aucpr"", ""learning_rate"": 0.05, ""max_depth"": 6, ""min_child_weight"": 10, ""n_estimators"": 500, ""random_state"": 42, ""scale_pos_weight"": 4.8963030364304245, ""subsample"": 0.8, ""tree_method"": ""hist""}"
+XGB_Macro,77.0,"{""colsample_bytree"": 0.8, ""early_stopping_rounds"": 35, ""eval_metric"": ""aucpr"", ""learning_rate"": 0.05, ""max_depth"": 6, ""min_child_weight"": 10, ""n_estimators"": 500, ""random_state"": 42, ""scale_pos_weight"": 4.8963030364304245, ""subsample"": 0.8, ""tree_method"": ""hist""}"

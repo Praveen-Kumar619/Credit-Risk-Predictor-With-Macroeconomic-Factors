@@ -1,0 +1,93 @@
+Feature,MeanAbsSHAP
+num__int_rate,0.22848894
+cat__purpose_small_business,0.2155702
+cat__emp_length_Missing,0.21019047
+num__annual_inc,0.19419135
+cat__purpose_wedding,0.18440484
+num__term_months,0.15469992
+num__dti,0.08255002
+num__open_acc,0.07814229
+num__loan_amnt,0.06973424
+cat__grade_A,0.0693853
+cat__purpose_vacation,0.06737371
+cat__emp_length_2 years,0.061832525
+num__fico_range_low,0.06081087
+num__inq_last_6mths,0.054389454
+cat__home_ownership_RENT,0.05415747
+cat__grade_B,0.049233902
+num__total_acc,0.044703677
+cat__purpose_car,0.04131668
+num__revol_bal,0.038443755
+num__revol_util,0.03654816
+cat__sub_grade_D2,0.035429582
+cat__purpose_moving,0.034981575
+cat__sub_grade_B2,0.032462128
+num__installment,0.029375788
+cat__verification_status_Source Verified,0.02907842
+cat__sub_grade_F1,0.028042465
+cat__home_ownership_MORTGAGE,0.026878767
+cat__sub_grade_C2,0.025995005
+cat__sub_grade_E1,0.025856806
+cat__sub_grade_C3,0.0246913
+cat__grade_C,0.022389913
+num__fico_range_high,0.020657552
+cat__purpose_renewable_energy,0.020341445
+cat__sub_grade_B3,0.020196045
+cat__sub_grade_B4,0.020134298
+cat__emp_length_5 years,0.017698519
+cat__sub_grade_A2,0.017070606
+cat__emp_length_8 years,0.01641235
+cat__sub_grade_B1,0.01611426
+cat__verification_status_Not Verified,0.015792497
+cat__sub_grade_D1,0.015539104
+cat__sub_grade_C1,0.015250503
+cat__purpose_medical,0.01471672
+cat__purpose_credit_card,0.014583408
+cat__emp_length_4 years,0.013996164
+cat__purpose_home_improvement,0.01296194
+cat__grade_E,0.012237416
+cat__emp_length_< 1 year,0.011514098
+cat__sub_grade_A1,0.011305842
+cat__sub_grade_G1,0.010913988
+cat__home_ownership_OWN,0.010552495
+cat__grade_D,0.010090733
+cat__emp_length_6 years,0.00967185
+cat__purpose_major_purchase,0.009622718
+cat__sub_grade_A4,0.00893071
+cat__verification_status_Verified,0.00879372
+cat__sub_grade_B5,0.008714757
+cat__emp_length_7 years,0.0075832726
+num__pub_rec_bankruptcies,0.007031128
+cat__emp_length_10+ years,0.0070225303
+cat__emp_length_1 year,0.0066498835
+num__delinq_2yrs,0.0065237284
+cat__emp_length_3 years,0.006398787
+cat__purpose_debt_consolidation,0.00639425
+cat__sub_grade_E3,0.0061598285
+cat__sub_grade_D3,0.005655117
+cat__sub_grade_A5,0.0053511215
+cat__sub_grade_E2,0.005308716
+cat__sub_grade_C4,0.0052954745
+cat__purpose_other,0.005049542
+cat__sub_grade_A3,0.0047459584
+cat__purpose_house,0.004192704
+cat__sub_grade_C5,0.00399009
+cat__grade_G,0.0038257553
+cat__emp_length_9 years,0.0038155713
+cat__sub_grade_D5,0.0037068042
+cat__sub_grade_E4,0.0035153213
+num__pub_rec,0.0020992362
+cat__grade_F,0.0017174548
+cat__sub_grade_F4,0.0012589095
+cat__sub_grade_D4,0.000405849
+cat__home_ownership_OTHER,0.0
+cat__home_ownership_NONE,0.0
+cat__sub_grade_G5,0.0
+cat__sub_grade_G4,0.0
+cat__purpose_educational,0.0
+cat__sub_grade_G3,0.0
+cat__sub_grade_G2,0.0
+cat__sub_grade_F5,0.0
+cat__sub_grade_F2,0.0
+cat__sub_grade_E5,0.0
+cat__sub_grade_F3,0.0

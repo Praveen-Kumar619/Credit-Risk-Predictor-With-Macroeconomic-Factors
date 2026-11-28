@@ -1,0 +1,32 @@
+feature_name,data_type,description,feature_group,allowed_for_model,reason_if_excluded
+id,int64,Unique loan/borrower identification number.,leakage,No,Identifier; uninformative and risks overfitting.
+issue_year,int64,Origination vintage year (2007-2017).,leakage,No,Used strictly as temporal partitioning split key to prevent lookahead bias.
+loan_status,object,Historical raw loan status string.,target,No,Outcome status; mapped to binary target 'default'.
+default,int64,"Ground truth binary target (0 = Fully Paid, 1 = Default/Charged Off).",target,Yes (Target),N/A - Prediction target.
+loan_amnt,float64,Listed principal amount of the loan applied for ($).,loan,Yes,Pre-origination contractual feature.
+term_months,int64,Repayment schedule duration (36 or 60 months).,loan,Yes,Pre-origination loan duration.
+int_rate,float64,Interest rate assigned on the loan (%).,loan,Yes,Pre-origination pricing.
+installment,float64,Monthly repayment obligation due from borrower ($).,loan,Yes,Contractual payment obligation.
+grade,object,LendingClub broad risk grade (A to G).,loan,Yes,Origination risk rating.
+sub_grade,object,LendingClub granular risk subgrade (A1 to G5).,loan,Yes,Granular origination risk rating.
+purpose,object,Self-reported borrower purpose for the loan category.,loan,Yes,Pre-origination loan intent.
+emp_length,object,Borrower employment tenure in years (< 1 year to 10+ years).,borrower,Yes,Pre-origination borrower stability.
+home_ownership,object,"Borrower residential ownership status (MORTGAGE, RENT, OWN).",borrower,Yes,Borrower collateral/asset profile.
+annual_inc,float64,Self-reported annual income of borrower ($).,borrower,Yes,Cashflow capacity indicator.
+verification_status,object,Income verification level by LendingClub.,borrower,Yes,Income information credibility.
+dti,float64,Debt-to-income ratio (excluding mortgage).,borrower,Yes,Pre-existing leverage burden.
+delinq_2yrs,float64,Number of 30+ days past-due delinquencies in past 2 years.,credit_history,Yes,Past credit delinquency history.
+fico_range_low,float64,Bureau FICO score range lower bound at origination.,credit_history,Yes,Core bureau creditworthiness measure.
+fico_range_high,float64,Bureau FICO score range upper bound at origination.,credit_history,Yes,Core bureau creditworthiness measure.
+inq_last_6mths,float64,Credit inquiries in the past 6 months (excluding auto/mortgage).,credit_history,Yes,Credit hunger/seeking behavior.
+open_acc,float64,Number of open credit lines in borrower credit file.,credit_history,Yes,Active credit line capacity.
+pub_rec,float64,Number of derogatory public records.,credit_history,Yes,Derogatory legal/credit record indicator.
+revol_bal,float64,Total credit revolving balance ($).,credit_history,Yes,Revolving credit exposure.
+revol_util,float64,Revolving line utilization percentage (%).,credit_history,Yes,Revolving credit exhaustion rate.
+total_acc,float64,Total number of credit lines ever opened.,credit_history,Yes,Depth of borrower credit history.
+pub_rec_bankruptcies,float64,Number of public record bankruptcies in credit bureau file.,credit_history,Yes,Severe historical credit failure.
+unemployment,float64,National unemployment rate (% of labor force) in issuance year.,macroeconomic,Yes (Model B),Macroeconomic labor market shock indicator.
+inflation,float64,Consumer price inflation rate (annual %) in issuance year.,macroeconomic,Yes (Model B),Purchasing power degradation indicator.
+GDP_growth,float64,Real GDP growth rate (annual %) in issuance year.,macroeconomic,Yes (Model B),Aggregate economic expansion/recession cycle.
+real_interest_rate,float64,Real interest rate (%) in issuance year.,macroeconomic,Yes (Model B),Monetary stance and debt burden cost.
+GDP_per_capita,float64,GDP per capita (current US$) in issuance year.,macroeconomic,Yes (Model B),Living standard and economic wealth level.

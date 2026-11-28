@@ -1,0 +1,187 @@
+================================================================================
+RESEARCH PROJECT PREPROCESSING REPORT
+Title: Merging Loan-Level and Macroeconomic Data for Recession-Aware Credit Risk Modeling
+Generated at: 2026-10-07 15:08:25
+================================================================================
+
+DATASET SUMMARY
+----------------
+Original LendingClub rows:       2,260,701
+Original LendingClub columns:    151
+
+YEAR FILTERING (TASK 3)
+-----------------------
+Restricted year range:           2007 through 2017
+Rows after 2007-2017 filtering:  1,765,426
+
+Year Distribution (2007-2017):
+  2007:        603
+  2008:      2,393
+  2009:      5,281
+  2010:     12,537
+  2011:     21,721
+  2012:     53,367
+  2013:    134,814
+  2014:    235,629
+  2015:    421,095
+  2016:    434,407
+  2017:    443,579
+
+LOAN STATUS DISTRIBUTION & TARGET FILTERING (TASK 4)
+-----------------------------------------------------
+All loan statuses in 2007-2017:
+  Fully Paid                                          :  1,029,307
+  Current                                             :    451,136
+  Charged Off                                         :    259,692
+  Late (31-120 days)                                  :     14,246
+  In Grace Period                                     :      5,517
+  Late (16-30 days)                                   :      2,746
+  Does not meet the credit policy. Status:Fully Paid  :      1,988
+  Does not meet the credit policy. Status:Charged Off :        761
+  Default                                             :         33
+
+Target Filtering (Fully Paid = 0, Charged Off = 1, Default = 1):
+  Fully Paid count:              1,029,307
+  Charged Off count:             259,692
+  Default count:                 33
+  Total Usable Rows:             1,289,032
+  Total Defaults:                259,725
+  Default Rate:                  20.15%
+
+DATA TYPE CONVERSION & VALIDATION (TASK 5)
+------------------------------------------
+  term: Converted ' 36 months' / ' 60 months' to integer term_months (36, 60).
+  Numeric variables validation:
+    - loan_amnt             : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - int_rate              : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - installment           : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - annual_inc            : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - dti                   : NaNs before=  223, NaNs after=  223, unexpected coerced=0
+    - delinq_2yrs           : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - fico_range_low        : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - fico_range_high       : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - inq_last_6mths        : NaNs before=    1, NaNs after=    1, unexpected coerced=0
+    - open_acc              : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - pub_rec               : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - revol_bal             : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - revol_util            : NaNs before=  783, NaNs after=  783, unexpected coerced=0
+    - total_acc             : NaNs before=    0, NaNs after=    0, unexpected coerced=0
+    - pub_rec_bankruptcies  : NaNs before=  697, NaNs after=  697, unexpected coerced=0
+
+WORLD BANK WDI MACROECONOMIC DATA (TASK 7)
+------------------------------------------
+WDI Years:                       2007 to 2017 (Total 11 years)
+Transformed WDI Data Table:
+ year  unemployment  inflation  GDP_growth  real_interest_rate  GDP_per_capita
+ 2007         4.622   2.852672    2.003858            5.199864    48050.227412
+ 2008         5.784   3.839100    0.113587            3.101042    48570.059427
+ 2009         9.254  -0.355546   -2.576500            2.617078    47194.950089
+ 2010         9.633   1.640043    2.695193            2.010283    48642.631209
+ 2011         8.949   3.156842    1.564407            1.162899    50024.881232
+ 2012         8.069   2.069337    2.289113            1.362464    51708.394061
+ 2013         7.375   1.464833    2.117830            1.522213    53297.386290
+ 2014         6.168   1.622223    2.523820            1.482561    55153.394018
+ 2015         5.280   0.118627    2.945550            2.310515    56849.469792
+ 2016         4.869   1.261583    1.819451            2.537232    57976.628204
+ 2017         4.355   2.130110    2.457622            2.265296    60047.719073
+
+DATASET MERGE (TASK 8 & 9)
+--------------------------
+Number of loans before merge:    1,289,032
+Number of loans after merge:     1,289,032
+Number of unmatched loans:       0 (100% matched)
+Final merged dataframe shape:    1,289,032 rows x 31 columns
+
+FINAL COLUMNS (31 Total):
+  Loan-level features (26):
+     1. id
+     2. issue_year
+     3. loan_status
+     4. default
+     5. loan_amnt
+     6. term_months
+     7. int_rate
+     8. installment
+     9. grade
+    10. sub_grade
+    11. purpose
+    12. emp_length
+    13. home_ownership
+    14. annual_inc
+    15. verification_status
+    16. dti
+    17. delinq_2yrs
+    18. fico_range_low
+    19. fico_range_high
+    20. inq_last_6mths
+    21. open_acc
+    22. pub_rec
+    23. revol_bal
+    24. revol_util
+    25. total_acc
+    26. pub_rec_bankruptcies
+  Macroeconomic features (5):
+     1. unemployment
+     2. inflation
+     3. GDP_growth
+     4. real_interest_rate
+     5. GDP_per_capita
+
+MISSING VALUE SUMMARY IN FINAL MERGED DATASET (TASK 6)
+------------------------------------------------------
+Column                    |  Missing Count | Missing Pct (%)
+------------------------------------------------------------
+id                        |              0 |         0.0000%
+issue_year                |              0 |         0.0000%
+loan_status               |              0 |         0.0000%
+default                   |              0 |         0.0000%
+loan_amnt                 |              0 |         0.0000%
+term_months               |              0 |         0.0000%
+int_rate                  |              0 |         0.0000%
+installment               |              0 |         0.0000%
+grade                     |              0 |         0.0000%
+sub_grade                 |              0 |         0.0000%
+purpose                   |              0 |         0.0000%
+emp_length                |              0 |         0.0000%
+home_ownership            |              0 |         0.0000%
+annual_inc                |              0 |         0.0000%
+verification_status       |              0 |         0.0000%
+dti                       |            223 |         0.0173%
+delinq_2yrs               |              0 |         0.0000%
+fico_range_low            |              0 |         0.0000%
+fico_range_high           |              0 |         0.0000%
+inq_last_6mths            |              1 |         0.0001%
+open_acc                  |              0 |         0.0000%
+pub_rec                   |              0 |         0.0000%
+revol_bal                 |              0 |         0.0000%
+revol_util                |            783 |         0.0607%
+total_acc                 |              0 |         0.0000%
+pub_rec_bankruptcies      |            697 |         0.0541%
+unemployment              |              0 |         0.0000%
+inflation                 |              0 |         0.0000%
+GDP_growth                |              0 |         0.0000%
+real_interest_rate        |              0 |         0.0000%
+GDP_per_capita            |              0 |         0.0000%
+
+NOTES ON MISSING VALUES:
+  - emp_length: 73,582 missing values preserved as explicit category 'Missing'.
+  - dti (223), inq_last_6mths (1), revol_util (783), pub_rec_bankruptcies (697) retained with NaNs intact
+    for user review of imputation strategies (no arbitrary imputation or row deletion applied).
+  - All macroeconomic indicators: 0 missing values.
+
+COMPUTATIONAL & MODELING RECOMMENDATIONS (TASK 10)
+--------------------------------------------------
+  1. Usable Dataset Size: 1,289,032 observations with 31 features.
+  2. In-memory footprint of merged dataset: ~304 MB.
+  3. Feasibility:
+     - Tree-based models (XGBoost, LightGBM, CatBoost) with histogram binning (hist / FastTree)
+       can easily train on 1.28M rows in minutes on modern hardware.
+     - However, computing SHAP values (TreeExplainer) on 1.28M rows across 100+ trees is computationally
+       prohibitive (can take many hours or days).
+  4. Recommended Modeling Strategy:
+     - Train baseline and candidate models on the FULL dataset (or a large train split of ~1M rows).
+     - Use a representative, stratified background/evaluation sample (e.g., 20,000 - 50,000 rows)
+       strictly for SHAP interpretation and feature interaction analysis.
+     - Alternatively, if hardware limits require faster hyperparameter search cycles, use a reproducible
+       stratified temporal split (e.g., train on 2007-2015, evaluate on 2016-2017 recession/expansion out-of-time test sets).
+================================================================================

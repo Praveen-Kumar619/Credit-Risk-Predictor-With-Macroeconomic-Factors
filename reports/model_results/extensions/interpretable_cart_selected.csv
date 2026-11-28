@@ -1,0 +1,2 @@
+Max_Depth,Min_Samples_Leaf,Node_Count,Validation_ROC_AUC,Validation_PR_AUC,Validation_Brier,Validation_Log_Loss,Locked_Validation_Threshold,Validation_F1_at_Locked
+5,500,63,0.7042038776290028,0.37760342616415543,0.20318520025889014,0.5907652694931814,0.47000000000000025,0.4448930055902457
